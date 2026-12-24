@@ -1,0 +1,9 @@
+{
+  "name": "汉字笔画 Logo 生成器",
+  "short_name": "笔画Logo",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#171717",
+  "lang": "zh-CN"
+}
